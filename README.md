@@ -42,6 +42,7 @@
 * [AppScreen](https://appscreen.pro) - Browser editor for App Store and Google Play screenshots. Place your app screens in iPhone, iPad and Android phone or tablet frames, add headlines and backgrounds, and export every store size. Free tier; Pro is a one-time $9.
 * [Screenshot Mockup by RadarMakers](https://radarmakers.com/tools/screenshot-mockup) - Frame a screenshot with a background, padding, rounded corners, a shadow and an optional browser bar, cover or blur private details, and export several exact sizes at once. Runs entirely in the browser with no signup, no watermark and nothing uploaded.
 * [Capture Full Page](https://www.capture-full-page.com) - Chrome extension for full page, visible screen, and area screenshots, with an editor for arrows, text, crop, and blur that hides emails and card numbers in one click. Exports PNG, JPEG, or multi-page PDF. Runs entirely in the browser, no account, nothing uploaded.
+* [SnapApp Device & Browser Frames](https://snapapp.im/tools/device-frame-mockup) - Place a screenshot in a macOS browser window, MacBook bezel, phone frame or long-scroll frame, with your own URL bar, light or dark chrome and backdrop, then export a watermark-free PNG. Runs entirely in the browser with no signup and nothing uploaded.
 
 ### APIs
 
